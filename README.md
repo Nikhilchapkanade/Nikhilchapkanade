@@ -81,6 +81,4 @@ I'm Nikhil, an AI/ML engineer based in Pune, India. I build projects at the inte
 
 Have an idea for an AI, vision, or creative software project? [Send me an email](mailto:nikhilchapkanade@gmail.com) or find me on [LinkedIn](https://linkedin.com/in/NikhilChapkanade).
 
-<p align="center">
-  <sub>Designed with original SVG artwork · <a href="./scripts/generate_art.py">Artwork source</a></sub>
-</p>
+
