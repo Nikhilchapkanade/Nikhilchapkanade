@@ -2,13 +2,11 @@
   <img src="./assets/banner.svg" width="100%" alt="Nikhil Chapkanade — AI, creative systems and full-stack development"/>
 </p>
 
-<p align="center">
-  <a href="https://portfolio-three-blush-68.vercel.app"><b>Explore my interactive portfolio ↗</b></a>
-</p>
+
+
 
 <p align="center">
   <a href="https://linkedin.com/in/NikhilChapkanade">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/nikhilchapkanade/">LeetCode</a> ·
   <a href="mailto:nikhilchapkanade@gmail.com">Email</a> ·
   <a href="https://instagram.com/i_am_nikkhil">Instagram</a>
 </p>
